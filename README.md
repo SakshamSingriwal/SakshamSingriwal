@@ -56,6 +56,33 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 
 <br>
 
+<img src="assets/head-novixo.svg?v=a800db92cd" width="100%" alt="World 3: more products I built at NOVIXO AI.">
+
+<table>
+<tr><th align="left" width="24%">Product&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left" width="40%">The&nbsp;customer's&nbsp;problem&nbsp;it&nbsp;solves</th><th align="left">My&nbsp;part&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>
+<tr>
+<td valign="top"><b>Workplace operations portal</b><br><sub>Serviced-office operator, Dubai</sub></td>
+<td valign="top">One place for a centre's daily operations: requests with a clear owner and approval, a parking register with its charges, vendor visits, monthly work reports, and a move-out checklist so no client leaves without returning access cards and parking passes.</td>
+<td valign="top">Lead engineer, from the client's requirements to a hosted demo on AWS: data model with row-level security, role-based access per floor, audit trail, e-mail connectors and the release process.</td>
+</tr>
+<tr>
+<td valign="top"><b>Literature acquisition service</b><br><sub>Drug-safety and research teams</sub></td>
+<td valign="top">Lets a customer's own AI assistant or system search many biomedical and regulatory sources through one controlled interface, with duplicates merged and the origin of every record kept.</td>
+<td valign="top">Sole engineer: MCP server and REST API, source connectors, de-duplication with human review of uncertain matches, job recovery and delivery to the customer's own systems.</td>
+</tr>
+<tr>
+<td valign="top"><b>People OS</b><br><sub>Internal HR system</sub></td>
+<td valign="top">Employee records, onboarding, leave, attendance and a payroll foundation for a small company, with two-person approval for salary changes.</td>
+<td valign="top">Sole engineer, for internal use.</td>
+</tr>
+</table>
+
+`Next.js` `TypeScript` `Python` `FastAPI` `PostgreSQL` `row-level security` `MCP` `AWS Aurora` `CloudFront` `AWS CDK`
+
+<sub>Proprietary work of NOVIXO AI. The code is private and client names are withheld.</sub>
+
+<br>
+
 <img src="assets/head-clients.svg?v=499ae55644" width="100%" alt="Side quests: client delivery.">
 
 <table>
@@ -69,6 +96,11 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 <td valign="top"><b>Relationship CRM and website</b><br><sub>Events and media business</sub></td>
 <td valign="top">Turns a founder's network into structured memory, following each contact from relationship to enquiry, deal, client and referral.</td>
 <td valign="top">Sole engineer, from requirements and design research to release.</td>
+</tr>
+<tr>
+<td valign="top"><b>Retail operating system</b><br><sub>Fashion and home retail brand, India</sub></td>
+<td valign="top">Replaces separate store, CRM, point-of-sale and finance tools with one app and one login: online orders, wholesale quotes to purchase orders, the boutique till and service appointments.</td>
+<td valign="top">Sole engineer, from requirements to a working build.</td>
 </tr>
 </table>
 
@@ -95,7 +127,7 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 
 <br>
 
-<img src="assets/career.svg?v=190ed14dc4" width="100%" alt="Career mode: founder and operations manager of StunnShot, three 24x7 gaming cafés (2017 to 2020); BCA (2020 to 2023); MBA in Business Analytics and HR (2024 to 2026); HR intern at Engineers India Limited (2025); Data Science intern at Spinnaker Analytics (2025); Associate Data Scientist at NOVIXO AI (Jan to Oct 2026); now Forward Deployed Engineer at NOVIXO AI (since Oct 2026); next, enterprise solution delivery.">
+<img src="assets/career.svg?v=36b836a588" width="100%" alt="Career mode: founder and operations manager of StunnShot, three 24x7 gaming cafés (2017 to 2020); BCA (2020 to 2023); MBA in Business Analytics and HR (2024 to 2026); HR intern at Engineers India Limited (2025); Data Science intern at Spinnaker Analytics (2026); Associate Data Scientist at NOVIXO AI (Jan to Oct 2026); now Forward Deployed Engineer at NOVIXO AI (since Oct 2026); next, enterprise solution delivery.">
 
 <details>
 <summary><b>Open the full experience log</b></summary>
@@ -112,7 +144,7 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 <td valign="top">Applied AI, machine learning and NLP in pharmacovigilance: preprocessing, exploratory analysis, feature engineering and validation on structured and unstructured drug-safety data. Worked on adverse-event identification, risk classification and case triage, with evaluation suited to compliance-sensitive settings and SHAP explanations for PV, compliance and non-technical stakeholders. Helped move AI from experimentation toward enterprise workflows with human review and traceability.</td>
 </tr>
 <tr>
-<td valign="top"><b>Data Science Intern</b><br><sub>Spinnaker Analytics · Boston, Massachusetts, remote · Oct 2025 to Dec 2025</sub></td>
+<td valign="top"><b>Data Science Intern</b><br><sub>Spinnaker Analytics · Boston, Massachusetts, remote · Jul 2026 to Sep 2026</sub></td>
 <td valign="top">Predictive analytics in Python, SQL, Pandas and NumPy: data cleaning, validation, exploratory analysis and preprocessing. Feature engineering, model development and evaluation on classification and forecasting projects, with every experiment and finding documented.</td>
 </tr>
 <tr>
