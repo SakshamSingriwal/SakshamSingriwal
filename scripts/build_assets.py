@@ -49,7 +49,7 @@ ALT = {
                   "Streamlit.",
     "career.svg": "Career mode: founder and operations manager of StunnShot, three 24x7 gaming cafés (2017 to 2020); "
                   "BCA (2020 to 2023); MBA in Business Analytics and HR (2024 to 2026); HR intern at Engineers India "
-                  "Limited (2025); Data Science intern at Spinnaker Analytics (2026); Associate Data Scientist at "
+                  "Limited (2025); Data Science intern at Spinnaker Analytics (2025); Associate Data Scientist at "
                   "NOVIXO AI (Jan to Oct 2026); now Forward Deployed Engineer at NOVIXO AI (since Oct 2026); next, "
                   "enterprise solution delivery.",
     "achievements.svg": "Education: MBA in Business Analytics and Human Resources (2024 to 2026, grade A) and Bachelor "
@@ -565,7 +565,7 @@ def career() -> None:
               ("2020-2023", [("Bachelor of", "t"), ("Computer", "t"), ("Applications", "t"), ("BVIMR", "o")],
                "#6C7BFF", ""),
               ("2024-2026", [("MBA, Business", "t"), ("Analytics and HR", "t"), ("BVIMR", "o")], "#6C7BFF", ""),
-              ("2025-2026", [("HR intern", "t"), ("Engineers India Limited", "o"), ("Data science intern", "t"),
+              ("2025", [("HR intern", "t"), ("Engineers India Limited", "o"), ("Data science intern", "t"),
                         ("Spinnaker Analytics", "o")], LIME, ""),
               ("JAN 2026", [("Associate", "t"), ("Data Scientist", "t"), ("NOVIXO AI", "o")], CYAN, ""),
               ("OCT 2026", [("Forward Deployed", "t"), ("Engineer", "t"), ("NOVIXO AI", "o")], PINK, "now"),

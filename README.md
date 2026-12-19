@@ -61,19 +61,19 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 <table>
 <tr><th align="left" width="24%">Product&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left" width="40%">The&nbsp;customer's&nbsp;problem&nbsp;it&nbsp;solves</th><th align="left">My&nbsp;part&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>
 <tr>
-<td valign="top"><b>Workplace operations portal</b><br><sub>Serviced-office operator, Dubai</sub></td>
-<td valign="top">One place for a centre's daily operations: requests with a clear owner and approval, a parking register with its charges, vendor visits, monthly work reports, and a move-out checklist so no client leaves without returning access cards and parking passes.</td>
-<td valign="top">Lead engineer, from the client's requirements to a hosted demo on AWS: data model with row-level security, role-based access per floor, audit trail, e-mail connectors and the release process.</td>
+<td valign="top"><b>Workplace operations portal</b><br><sub>Serviced-office operator, Dubai · Dec 2026 to present</sub></td>
+<td valign="top">One place for a centre's daily operations: requests with a clear owner and approval, a parking register with its charges, vendor visits, monthly work reports, and move-out safeguards so every access card and parking pass is returned before a client leaves.</td>
+<td valign="top">Leading the delivery, from requirement discovery with the client's operations and finance teams to a hosted demo on AWS: role-based access per floor, data-level security, a tamper-evident audit trail and deployment planning for the client's own servers.</td>
 </tr>
 <tr>
-<td valign="top"><b>Literature acquisition service</b><br><sub>Drug-safety and research teams</sub></td>
-<td valign="top">Lets a customer's own AI assistant or system search many biomedical and regulatory sources through one controlled interface, with duplicates merged and the origin of every record kept.</td>
-<td valign="top">Sole engineer: MCP server and REST API, source connectors, de-duplication with human review of uncertain matches, job recovery and delivery to the customer's own systems.</td>
+<td valign="top"><b>Governed agentic AI framework</b><br><sub>Regulated workflows · Aug 2026 to Oct 2026</sub></td>
+<td valign="top">Lets AI agents work with regulated enterprise systems through controlled, auditable and human-supervised tools, so an agent can act without acting alone.</td>
+<td valign="top">Design and development of the MCP and API integration layer, human approval and exception handling, access control, provenance of every AI action, and recovery.</td>
 </tr>
 <tr>
-<td valign="top"><b>People OS</b><br><sub>Internal HR system</sub></td>
-<td valign="top">Employee records, onboarding, leave, attendance and a payroll foundation for a small company, with two-person approval for salary changes.</td>
-<td valign="top">Sole engineer, for internal use.</td>
+<td valign="top"><b>HR management and compliance platform</b><br><sub>Internal · Jan 2026 to Mar 2026</sub></td>
+<td valign="top">Employee records, attendance, leave and HR workflows in one system, with an assistant for HR questions and alerts when a relevant policy or regulation changes.</td>
+<td valign="top">Designed and developed the platform: role-based access, workflow automation and compliance monitoring.</td>
 </tr>
 </table>
 
@@ -88,19 +88,19 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 <table>
 <tr><th align="left" width="24%">Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left" width="40%">The&nbsp;customer's&nbsp;problem&nbsp;it&nbsp;solves</th><th align="left">My&nbsp;part&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>
 <tr>
-<td valign="top"><b>Booking and CRM platform</b><br><sub>Home-services company, Melbourne</sub></td>
+<td valign="top"><b>Booking and CRM platform</b><br><sub>Home-services company, Melbourne · Oct 2026</sub></td>
 <td valign="top">One system for the public website, online booking, quotes, job scheduling, reminders and customer records, replacing scattered tools.</td>
 <td valign="top">Platform, data model, API and staff application, delivered with a colleague who led the visual front end.</td>
 </tr>
 <tr>
-<td valign="top"><b>Relationship CRM and website</b><br><sub>Events and media business</sub></td>
+<td valign="top"><b>Relationship CRM and website</b><br><sub>Events and media agency, India · Oct 2026</sub></td>
 <td valign="top">Turns a founder's network into structured memory, following each contact from relationship to enquiry, deal, client and referral.</td>
 <td valign="top">Sole engineer, from requirements and design research to release.</td>
 </tr>
 <tr>
-<td valign="top"><b>Retail operating system</b><br><sub>Fashion and home retail brand, India</sub></td>
+<td valign="top"><b>Retail operating system</b><br><sub>Fashion and home retail brand, India · Dec 2026 to present</sub></td>
 <td valign="top">Replaces separate store, CRM, point-of-sale and finance tools with one app and one login: online orders, wholesale quotes to purchase orders, the boutique till and service appointments.</td>
-<td valign="top">Sole engineer, from requirements to a working build.</td>
+<td valign="top">Sole engineer, building it now.</td>
 </tr>
 </table>
 
@@ -112,7 +112,7 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 
 <img src="assets/erp.svg?v=16a4506131" width="100%" alt="Bonus level, a product from my own business: a gaming café ERP. I ran the cafés this was built for, so the requirements came from the floor: one session and billing engine for every table and console, a live floor view, customers and memberships, a wallet, bookings without clashes, a food and beverage counter, and separate apps for the owner and for customers. Built with NestJS, PostgreSQL, Prisma, React, Socket.IO and Docker.">
 
-<sub>The code is private.</sub>
+<sub>Snooker centre management system · Aug 2025 to Dec 2025 · The code is private.</sub>
 
 <br>
 
@@ -127,7 +127,7 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 
 <br>
 
-<img src="assets/career.svg?v=36b836a588" width="100%" alt="Career mode: founder and operations manager of StunnShot, three 24x7 gaming cafés (2017 to 2020); BCA (2020 to 2023); MBA in Business Analytics and HR (2024 to 2026); HR intern at Engineers India Limited (2025); Data Science intern at Spinnaker Analytics (2026); Associate Data Scientist at NOVIXO AI (Jan to Oct 2026); now Forward Deployed Engineer at NOVIXO AI (since Oct 2026); next, enterprise solution delivery.">
+<img src="assets/career.svg?v=190ed14dc4" width="100%" alt="Career mode: founder and operations manager of StunnShot, three 24x7 gaming cafés (2017 to 2020); BCA (2020 to 2023); MBA in Business Analytics and HR (2024 to 2026); HR intern at Engineers India Limited (2025); Data Science intern at Spinnaker Analytics (2025); Associate Data Scientist at NOVIXO AI (Jan to Oct 2026); now Forward Deployed Engineer at NOVIXO AI (since Oct 2026); next, enterprise solution delivery.">
 
 <details>
 <summary><b>Open the full experience log</b></summary>
@@ -144,7 +144,7 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 <td valign="top">Applied AI, machine learning and NLP in pharmacovigilance: preprocessing, exploratory analysis, feature engineering and validation on structured and unstructured drug-safety data. Worked on adverse-event identification, risk classification and case triage, with evaluation suited to compliance-sensitive settings and SHAP explanations for PV, compliance and non-technical stakeholders. Helped move AI from experimentation toward enterprise workflows with human review and traceability.</td>
 </tr>
 <tr>
-<td valign="top"><b>Data Science Intern</b><br><sub>Spinnaker Analytics · Boston, Massachusetts, remote · Jul 2026 to Sep 2026</sub></td>
+<td valign="top"><b>Data Science Intern</b><br><sub>Spinnaker Analytics · Boston, Massachusetts, remote · Oct 2025 to Dec 2025</sub></td>
 <td valign="top">Predictive analytics in Python, SQL, Pandas and NumPy: data cleaning, validation, exploratory analysis and preprocessing. Feature engineering, model development and evaluation on classification and forecasting projects, with every experiment and finding documented.</td>
 </tr>
 <tr>
@@ -176,7 +176,7 @@ A drug-safety (pharmacovigilance) platform for pharmaceutical companies and cont
 <img src="assets/footer.svg?v=f9573a3fda" width="100%" alt="Thanks for playing. Open to conversations about forward deployed engineering, solutions engineering and enterprise AI delivery.">
 
 <p align="center">
-<a href="https://linkedin.com/in/saksham-singriwal-71b7a8173"><img src="assets/btn-linkedin.svg?v=a25efa432c" height="56" alt="LinkedIn"></a>&nbsp;
+<a href="https://www.linkedin.com/in/sakshamsingriwal"><img src="assets/btn-linkedin.svg?v=a25efa432c" height="56" alt="LinkedIn"></a>&nbsp;
 <a href="mailto:sakshamsingriwal1997@gmail.com"><img src="assets/btn-email.svg?v=28a3c05ebf" height="56" alt="Email sakshamsingriwal1997@gmail.com"></a>&nbsp;
 <a href="https://github.com/SakshamSingriwal?tab=repositories"><img src="assets/btn-github.svg?v=2499c97962" height="56" alt="GitHub repositories"></a>
 </p>
